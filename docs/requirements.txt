@@ -76,7 +76,7 @@ markupsafe==2.1.5
     #   nbconvert
 matplotlib-inline==0.1.7
     # via ipython
-mistune==3.3.3
+mistune==3.3.4
     # via nbconvert
 nbclient==0.10.0
     # via nbconvert
